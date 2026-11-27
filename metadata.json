@@ -1,0 +1,12 @@
+{
+  "name": "Remix PaudhaMitra",
+  "description": "\n3D app icon for \"PaudhaMitra\", a vibrant emerald-green plant sprout with two glossy dewy leaves rising out of rich dark terracotta soil inside a sleek rounded square badge, wrapped gently by a warm golden-amber morning sun-ring and a subtle glowing AI leaf-vein circuit pulse, soft studio lighting, Pixar-inspired smooth 3D render style, clean deep forest-green background (#1B4332), centered composition, no text or letters.\n",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
